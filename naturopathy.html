@@ -484,20 +484,34 @@ section p {
     gap: 20px;
 }
 
+
 .principle-card {
+    display: grid;
+    grid-template-columns: clamp(75px, 12vw, 115px) minmax(0, 1fr);
+    column-gap: 18px;
+    align-content: start;
     background: #E8EEDB;
     padding: 28px;
     border-radius: 20px;
     min-width: 0;
 }
-        
+
 .principle-icon {
-    width: 70px;
-    height: 70px;
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    width: 100%;
+    height: auto;
     object-fit: contain;
     display: block;
-    margin: 0 0 14px 0;
+    margin: 0;
+    align-self: start;
 }
+
+.principle-card > h3,
+.principle-card > p {
+    grid-column: 2;
+}
+
 
 
 .principle-card h3 {
