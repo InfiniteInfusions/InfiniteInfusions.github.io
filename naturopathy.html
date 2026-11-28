@@ -452,6 +452,93 @@ section p {
     text-shadow: 0 1px 8px rgba(255, 253, 248, 0.7);
 }
 
+     
+/* SIX PRINCIPLES OF NATUROPATHY */
+
+.principles-overview {
+    background: #FFFDF8;
+    padding: 35px;
+    border-radius: 20px;
+}
+
+.principles-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.principles-intro h2 {
+    font-family: 'Bookman Old Style', serif;
+    color: #364A3F;
+    font-size: 2rem;
+    margin-bottom: 18px;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.principle-card {
+    background: #E8EEDB;
+    padding: 28px;
+    border-radius: 20px;
+    min-width: 0;
+}
+
+.principle-card h3 {
+    font-family: 'Bookman Old Style', serif;
+    font-size: 1.35rem;
+    color: #364A3F;
+    margin: 0 0 15px;
+}
+
+.principle-card p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* MEDICAL CARE CARD */
+
+.medical-care-card {
+    background: #F5F0E8;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.medical-care-card h3 {
+    font-family: 'Bookman Old Style', serif;
+    font-size: 1.5rem;
+    color: #364A3F;
+    margin: 0 0 15px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 700px) {
+
+    .principles-overview {
+        padding: 20px 15px;
+    }
+
+    .principles-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .principle-card {
+        padding: 22px 18px;
+    }
+
+    .medical-care-card {
+        padding: 25px 18px;
+    }
+}
+   
     </style>
 </head>
 
@@ -481,36 +568,136 @@ section p {
     <a href="index.html" class="back-home-button">← Back to Home</a>
 </div>
 
-       <section id="overview">
-           <div class="overview-content">
-    <h2>Understanding Naturopathy</h2>
-    <p>
-        Naturopathy takes a whole-person approach to wellbeing, exploring
-        how lifestyle, nutrition, the body's natural processes and the
-        environment can influence health. It encourages learning about
-        the factors that support wellbeing while recognising the
-        importance of appropriate medical care when needed.
-    </p>
-    <p>
-        At Infinite Infusions, we explore naturopathy through curiosity,
-        knowledge and respect for the natural world. We look at how the
-        body's systems work, how everyday habits can influence wellbeing,
-        and how traditional approaches relate to current scientific
-        understanding.
-    </p>
-        <div class="philosophy-card">
-    <h3>THE NATUROPATHIC PHILOSOPHY</h3>
+      
+<section id="overview" class="principles-overview">
 
-    <h2>Treat the whole person.</h2>
+    <div class="principles-intro">
+        <h2>The Six Principles of Naturopathy</h2>
 
-    <p>
-        A holistic approach considers the individual as a whole,
-        recognising the relationship between physical health,
-        emotional wellbeing, lifestyle and environment.
-    </p>
-</div>       
-           </div>
-       </section>
+        <p>
+            Naturopathy is guided by six traditional principles
+            that emphasise holistic wellbeing, prevention,
+            education and respect for the natural world.
+            At Infinite Infusions, we explore these principles
+            through curiosity, knowledge and an appreciation
+            of both traditional practice and modern science.
+        </p>
+    </div>
+
+    <div class="principles-grid">
+
+        <article class="principle-card">
+            <h3>1. First, Do No Harm</h3>
+            <p>
+                <em>Primum non nocere</em>
+            </p>
+            <p>
+                This principle emphasises safety and the
+                importance of avoiding unnecessary harm.
+                Naturopathic practitioners should consider
+                potential side effects, herb-drug interactions
+                and individual health circumstances when
+                recommending approaches to wellbeing.
+            </p>
+        </article>
+
+        <article class="principle-card">
+            <h3>2. The Healing Power of Nature</h3>
+            <p>
+                <em>Vis medicatrix naturae</em>
+            </p>
+            <p>
+                This principle recognises the body's natural
+                processes and its capacity for recovery.
+                Naturopathic traditions explore how
+                nourishing foods, plants and time spent
+                in nature may support general wellbeing.
+            </p>
+        </article>
+
+        <article class="principle-card">
+            <h3>3. Find and Treat the Cause</h3>
+            <p>
+                <em>Tolle causam</em>
+            </p>
+            <p>
+                Rather than focusing solely on symptoms,
+                this principle encourages consideration
+                of factors that may contribute to health
+                concerns, including nutrition, lifestyle,
+                environment and individual circumstances.
+            </p>
+        </article>
+
+        <article class="principle-card">
+            <h3>4. Treat the Whole Person</h3>
+            <p>
+                <em>Tolle totum</em>
+            </p>
+            <p>
+                Holistic practice considers the individual
+                as a whole, recognising the connections
+                between physical, mental, emotional and
+                spiritual wellbeing, alongside lifestyle
+                and environmental influences.
+            </p>
+        </article>
+
+        <article class="principle-card">
+            <h3>5. Prevention</h3>
+            <p>
+                <em>Praevenic</em>
+            </p>
+            <p>
+                Prevention focuses on supporting long-term
+                wellbeing through everyday habits.
+                A balanced diet, regular movement,
+                adequate rest and informed lifestyle
+                choices can all contribute to maintaining
+                good health.
+            </p>
+        </article>
+
+        <article class="principle-card">
+            <h3>6. The Therapist as Teacher</h3>
+            <p>
+                <em>Docere</em>
+            </p>
+            <p>
+                Education encourages individuals to
+                understand their bodies and participate
+                actively in decisions about their health.
+                The practitioner aims to share knowledge,
+                support informed choices and encourage
+                personal responsibility for wellbeing.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="medical-care-card">
+
+        <h3>Naturopathy and Medical Care</h3>
+
+        <p>
+
+    At Infinite Infusions, we recognise the value of both traditional naturopathic knowledge and modern medical science. 
+    We believe these approaches can work alongside one another, sharing a common purpose of supporting health, wellbeing and informed personal choices.
+        </p>
+        <p>
+            
+    Natural preparations can have significant physiological effects, and some may interact with prescribed medicines.
+      
+    Understanding these interactions, recognising individual circumstances and communicating openly with qualified healthcare professionals are essential to responsible care.
+       </p>
+        <p>
+    Appropriate medical assessment, diagnosis and treatment are important elements of a comprehensive, holistic approach to health and wellbeing.
+        </p>
+
+    </div>
+
+</section>
+
 
         <div class="topic-card-grid">
            <section id="hydration" class="topic-card">
