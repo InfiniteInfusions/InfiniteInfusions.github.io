@@ -593,7 +593,37 @@ section p {
         padding: 25px 18px;
     }
 }
-   
+
+        
+/* EXPANDABLE READ MORE SECTIONS */
+
+.read-more-box {
+    background: #FFFDF8;
+    border-radius: 12px;
+    padding: 0 18px;
+    margin-top: 18px;
+}
+
+.read-more-box summary {
+    cursor: pointer;
+    padding: 15px 0;
+    font-weight: 700;
+    color: #364A3F;
+}
+
+.read-more-box summary:hover {
+    text-decoration: underline;
+}
+
+.read-more-box[open] summary {
+    border-bottom: 1px solid #D8DFCC;
+}
+
+.read-more-box p {
+    margin: 14px 0;
+    line-height: 1.7;
+}
+
     </style>
 </head>
 
@@ -787,6 +817,10 @@ section p {
         breathing and bowel movements, so regular fluid intake helps
         replace those losses.
     </p>
+               
+<details class="read-more-box">
+    <summary>Read more</summary>
+
     <p>
         The kidneys help regulate water and electrolyte levels. They
         filter the blood, remove waste products and adjust how much
@@ -800,6 +834,9 @@ section p {
         can help maintain hydration. Anyone advised to restrict fluids
         for a medical condition should follow their clinician's advice.
     </p>
+    
+</details>
+
            </section>
         <section class="topic-card">
             
