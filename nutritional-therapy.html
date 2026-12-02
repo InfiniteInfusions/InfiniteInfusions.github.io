@@ -1,7 +1,213 @@
 
-.medical-care-card {
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutritional Therapy | Infinite Infusions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
     background: #F5F0E8;
+    color: #364A3F;
+    font-family: 'Lato', sans-serif;
+}
+
+header {
+    min-height: 330px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image:
+        linear-gradient(
+            rgba(255,253,248,0.82),
+            rgba(245,240,232,0.82)
+        ),
+        url('digestion.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+h1 {
+    font-family: 'Bookman Old Style', Georgia, serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #203B2B;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+}
+
+.banner-subtitle {
+    max-width: 750px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.section-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    background: #E9EBD9;
+    padding: 18px 20px;
+}
+
+.section-nav a {
+    font-weight: 700;
+    color: #364A3F;
+    text-decoration: none;
+    padding: 7px 0;
+}
+
+.section-nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 28px 75px;
+}
+
+.back-home-row,
+.back-explore-row {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.back-explore-row {
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+.back-home-button {
+    display: inline-block;
+    background: #E9EBD9;
+    color: #364A3F;
+    text-decoration: none;
+    padding: 11px 23px;
+    border-radius: 25px;
+}
+
+.back-home-button:hover {
+    background: #DDE5CC;
+}
+
+.intro-section {
+    background: #FFFDF8;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.intro-section h2,
+.topic-card h2,
+.medical-care-card h2 {
+    font-family: 'Bookman Old Style', Georgia, serif;
+    color: #364A3F;
+}
+
+.intro-section h2 {
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+.intro-section p {
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.topic-card {
+    background: #E8EEDB;
     padding: 30px;
+    border-radius: 20px;
+    min-width: 0;
+}
+
+.topic-card:nth-child(4n+2),
+.topic-card:nth-child(4n+3) {
+    background: #F0EEDF;
+}
+
+.topic-card h2 {
+    font-size: 1.45rem;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.topic-card p {
+    font-size: 1.02rem;
+    line-height: 1.8;
+}
+
+.topic-number {
+    display: block;
+    font-weight: 700;
+    color: #74845A;
+    margin-bottom: 13px;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+}
+
+details {
+    background: rgba(255,253,248,0.8);
+    border-radius: 12px;
+    padding: 0 18px;
+    margin-top: 20px;
+}
+
+summary {
+    cursor: pointer;
+    padding: 16px 0;
+    font-weight: 700;
+    color: #364A3F;
+}
+
+summary:hover {
+    text-decoration: underline;
+}
+
+details[open] summary {
+    border-bottom: 1px solid #D8DFCC;
+}
+
+.read-more-content {
+    padding: 8px 0 15px;
+}
+
+.read-more-content p {
+    font-size: 0.98rem;
+    margin-bottom: 12px;
+}
+
+.medical-care-card {
+    background: #FFFDF8;
+    padding: 45px 75px;
     border-radius: 20px;
     margin-top: 30px;
     text-align: center;
@@ -12,23 +218,464 @@
 .medical-care-card::after {
     content: "";
     position: absolute;
-    width: 105px;
-    height: 105px;
+    width: 100px;
+    height: 100px;
     background-repeat: no-repeat;
     background-size: contain;
     pointer-events: none;
 }
 
-/* Top-left botanical decoration */
 .medical-care-card::before {
     background-image: url('leaf-bottom-left.svg');
-    top: -14px;
-    left: -14px;
+    top: -12px;
+    left: -12px;
 }
 
-/* Bottom-right botanical decoration */
 .medical-care-card::after {
     background-image: url('leaf-top-right.svg');
-    bottom: -14px;
-    right: -14px;
+    bottom: -12px;
+    right: -12px;
 }
+
+.medical-care-card h2 {
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.medical-care-card p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #68766C;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+    header {
+        min-height: 260px;
+    }
+
+    h1 {
+        font-size: 2.1rem;
+    }
+
+    .section-nav {
+        gap: 8px 15px;
+        padding: 13px;
+    }
+
+    .section-nav a {
+        font-size: 0.88rem;
+    }
+
+    main {
+        padding: 25px 15px 50px;
+    }
+
+    .intro-section {
+        padding: 25px 20px;
+    }
+
+    .topic-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .topic-card {
+        padding: 25px 20px;
+    }
+
+    .medical-care-card {
+        padding: 45px 30px;
+    }
+
+    .medical-care-card::before,
+    .medical-care-card::after {
+        width: 65px;
+        height: 65px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nutritional Therapy</h1>
+    <p class="banner-subtitle">
+        Exploring the relationship between food,
+        nourishment, balance and wellbeing.
+    </p>
+</header>
+
+<nav class="section-nav">
+    <a href="#overview">Overview</a>
+    <a href="#macronutrients">Macronutrients</a>
+    <a href="#micronutrients">Vitamins & Minerals</a>
+    <a href="#fibre">Fibre</a>
+    <a href="#hydration">Hydration</a>
+    <a href="#gut-health">Gut Health</a>
+    <a href="#nourishment">Nourishment</a>
+</nav>
+
+<main>
+
+<div class="back-home-row">
+    <a href="index.html" class="back-home-button">
+        ← Back to Home
+    </a>
+</div>
+
+<section id="overview" class="intro-section">
+
+    <h2>Understanding Nutritional Therapy</h2>
+
+    <p>
+        Nutritional therapy explores the relationship
+        between the foods we eat, the nutrients they
+        provide and the ways our bodies use them
+        to maintain health and wellbeing.
+    </p>
+
+    <p>
+        At Infinite Infusions, we approach nutrition
+        through an appreciation of traditional food
+        knowledge, modern nutritional science and
+        the importance of individual circumstances.
+    </p>
+
+    <p>
+        Explore the subjects below to learn more
+        about the essential elements of nourishment.
+        Select Read more to expand each topic.
+    </p>
+
+</section>
+
+<div class="topic-grid">
+
+<section id="macronutrients" class="topic-card">
+
+    <span class="topic-number">01 / ENERGY & STRUCTURE</span>
+    <h2>Macronutrients</h2>
+
+    <p>
+        Macronutrients are nutrients required in
+        relatively large amounts. They include
+        carbohydrates, proteins and fats.
+    </p>
+
+    <p>
+        Each plays an important role in providing
+        energy and supporting the body's everyday
+        functions.
+    </p>
+
+    <details>
+        <summary>Read more</summary>
+        <div class="read-more-content">
+
+            <p>
+                Carbohydrates provide energy and
+                are found in foods including grains,
+                potatoes, fruit and pulses.
+            </p>
+
+            <p>
+                Proteins supply amino acids used
+                in the growth and maintenance
+                of body tissues.
+            </p>
+
+            <p>
+                Fats support essential functions,
+                including the absorption of
+                fat-soluble vitamins.
+            </p>
+
+        </div>
+    </details>
+
+</section>
+
+<section id="micronutrients" class="topic-card">
+
+    <span class="topic-number">02 / ESSENTIAL NUTRIENTS</span>
+    <h2>Vitamins and Minerals</h2>
+
+    <p>
+        Vitamins and minerals are needed in
+        smaller quantities than macronutrients,
+        yet they are essential for many
+        physiological processes.
+    </p>
+
+    <p>
+        A varied diet helps provide the range
+        of micronutrients required by the body.
+    </p>
+
+    <details>
+        <summary>Read more</summary>
+        <div class="read-more-content">
+
+            <p>
+                Calcium contributes to healthy
+                bones and teeth, while iron is
+                important for normal red blood
+                cell function.
+            </p>
+
+            <p>
+                Vitamin C supports several body
+                functions and helps the absorption
+                of iron from plant foods.
+            </p>
+
+            <p>
+                Individual requirements may vary
+                according to age, health,
+                dietary patterns and other
+                personal circumstances.
+            </p>
+
+        </div>
+    </details>
+
+</section>
+
+<section id="fibre" class="topic-card">
+
+    <span class="topic-number">03 / DIGESTIVE WELLBEING</span>
+    <h2>Dietary Fibre</h2>
+
+    <p>
+        Fibre is a component of plant foods
+        that supports healthy bowel function
+        and contributes to digestive wellbeing.
+    </p>
+
+    <p>
+        Wholegrains, vegetables, fruits,
+        pulses, nuts and seeds are
+        valuable dietary sources.
+    </p>
+
+    <details>
+        <summary>Read more</summary>
+        <div class="read-more-content">
+
+            <p>
+                Different types of dietary fibre
+                have different properties.
+                Some contribute to stool bulk,
+                while others are fermented by
+                microorganisms in the gut.
+            </p>
+
+            <p>
+                UK guidance recommends around
+                30 grams of fibre daily
+                for most adults.
+            </p>
+
+            <p>
+                Increasing fibre gradually
+                alongside adequate fluid intake
+                may help reduce digestive discomfort.
+            </p>
+
+        </div>
+    </details>
+
+</section>
+
+<section id="hydration" class="topic-card">
+
+    <span class="topic-number">04 / AN EVERYDAY ESSENTIAL</span>
+    <h2>Water and Hydration</h2>
+
+    <p>
+        Water is essential to life and
+        participates in numerous processes
+        throughout the human body.
+    </p>
+
+    <p>
+        It helps regulate temperature,
+        transport nutrients and maintain
+        normal physiological function.
+    </p>
+
+    <details>
+        <summary>Read more</summary>
+        <div class="read-more-content">
+
+            <p>
+                Fluid requirements vary
+                according to factors such
+                as activity, environment
+                and individual health.
+            </p>
+
+            <p>
+                Water, milk and other
+                suitable drinks contribute
+                to daily fluid intake.
+            </p>
+
+            <p>
+                Many fruits and vegetables
+                also provide water as
+                part of a balanced diet.
+            </p>
+
+        </div>
+    </details>
+
+</section>
+
+<section id="gut-health" class="topic-card">
+
+    <span class="topic-number">05 / THE DIGESTIVE SYSTEM</span>
+    <h2>Digestion and Gut Health</h2>
+
+    <p>
+        The digestive system breaks food down
+        into nutrients that can be absorbed
+        and used throughout the body.
+    </p>
+
+    <p>
+        The gut also contains a diverse
+        community of microorganisms,
+        collectively known as the
+        gut microbiome.
+    </p>
+
+    <details>
+        <summary>Read more</summary>
+        <div class="read-more-content">
+
+            <p>
+                The gut microbiome is involved
+                in several processes, including
+                the breakdown of certain
+                dietary fibres.
+            </p>
+
+            <p>
+                A varied dietary pattern
+                containing plant foods
+                can support digestive health.
+            </p>
+
+            <p>
+                Persistent or concerning
+                digestive symptoms should
+                be assessed by an appropriate
+                healthcare professional.
+            </p>
+
+        </div>
+    </details>
+
+</section>
+
+<section id="nourishment" class="topic-card">
+
+    <span class="topic-number">06 / EVERYDAY BALANCE</span>
+    <h2>Everyday Nourishment</h2>
+
+    <p>
+        Good nutrition is about more than
+        individual nutrients. Dietary variety,
+        balance, enjoyment and personal
+        circumstances also matter.
+    </p>
+
+    <p>
+        Small, sustainable choices can
+        contribute to long-term wellbeing.
+    </p>
+
+    <details>
+        <summary>Read more</summary>
+        <div class="read-more-content">
+
+            <p>
+                Choosing a variety of foods
+                from different food groups
+                can help support an
+                adequate nutrient intake.
+            </p>
+
+            <p>
+                Practical changes might
+                include eating more vegetables,
+                choosing wholegrains more
+                often and incorporating
+                beans or lentils into meals.
+            </p>
+
+            <p>
+                Nutritional needs and
+                preferences differ between
+                individuals, so flexibility
+                and personal context matter.
+            </p>
+
+        </div>
+    </details>
+
+</section>
+
+</div>
+
+<section class="medical-care-card">
+
+    <h2>Nutritional Therapy and Medical Care</h2>
+
+    <p>
+        At Infinite Infusions, we recognise
+        the importance of nutrition alongside
+        appropriate medical assessment,
+        diagnosis and treatment.
+    </p>
+
+    <p>
+        Individual dietary requirements
+        may be influenced by health
+        conditions, prescribed medicines,
+        allergies and other circumstances.
+    </p>
+
+    <p>
+        Nutritional knowledge can contribute
+        to informed decisions about wellbeing,
+        while personalised healthcare advice
+        remains important when managing
+        medical conditions.
+    </p>
+
+</section>
+
+<div class="back-explore-row">
+    <a href="index.html#explore" class="back-home-button">
+        ← Back to Explore
+    </a>
+</div>
+
+</main>
+
+<footer>
+    Infinite Infusions · Exploring nature,
+    nourishment and wellbeing
+</footer>
+
+</body>
+</html>
