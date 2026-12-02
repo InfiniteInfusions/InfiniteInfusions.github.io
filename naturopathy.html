@@ -529,13 +529,41 @@ section p {
 
 /* MEDICAL CARE CARD */
 
+
 .medical-care-card {
     background: #F5F0E8;
     padding: 30px;
     border-radius: 20px;
     margin-top: 30px;
     text-align: center;
+    position: relative;
 }
+
+.medical-care-card::before,
+.medical-care-card::after {
+    content: "";
+    position: absolute;
+    width: 105px;
+    height: 105px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    pointer-events: none;
+}
+
+/* Top-left botanical decoration */
+.medical-care-card::before {
+    background-image: url('leaf-bottom-left.svg');
+    top: -14px;
+    left: -14px;
+}
+
+/* Bottom-right botanical decoration */
+.medical-care-card::after {
+    background-image: url('leaf-top-right.svg');
+    bottom: -14px;
+    right: -14px;
+}
+
 
 .medical-care-card h3 {
     font-family: 'Bookman Old Style', serif;
